@@ -1,0 +1,36 @@
+.container {
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.planetCard {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #f9fafb;
+}
+
+.planetCard h2 {
+  margin-bottom: 10px;
+}
+
+.planetCard ul {
+  list-style: none;
+  padding: 0;
+}
+
+.planetCard li {
+  margin-bottom: 8px;
+}
+
+select {
+  margin-left: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
